@@ -44,14 +44,14 @@ html,body { width:100%; min-height:100vh; background:var(--night); color:var(--t
 .horizon { position:absolute; bottom:0; left:0; right:0; height:220px;
   background:linear-gradient(180deg,transparent,#160618 35%,#2a0a20 65%,#3d0a08 100%);
   pointer-events:none; }
-.sun-rays { position:absolute; bottom:-28px; left:50%; transform:translateX(-50%);
-  width:360px; height:240px; border-radius:50%;
+.sun-rays { position:absolute; bottom:-10px; left:50%; transform:translateX(-50%);
+  width:320px; height:210px; border-radius:50%;
   background:radial-gradient(ellipse,rgba(255,200,0,.16) 0%,rgba(255,140,0,.08) 36%,transparent 70%);
   pointer-events:none; animation:rayPulse 4s ease-in-out infinite; }
 @keyframes rayPulse { 0%,100%{opacity:.6;transform:translateX(-50%) scale(1)}
   50%{opacity:1;transform:translateX(-50%) scale(1.1)} }
-.sun-rise { position:absolute; bottom:-22px; left:50%; transform:translateX(-50%);
-  width:96px; height:96px;
+.sun-rise { position:absolute; bottom:8px; left:50%; transform:translateX(-50%);
+  width:78px; height:78px;
   background:radial-gradient(circle,#fffde0 10%,#ffd700 40%,#ff8c00 75%,transparent 100%);
   border-radius:50%;
   box-shadow:0 0 54px 22px rgba(255,200,0,.34),0 0 120px 52px rgba(255,140,0,.2);
